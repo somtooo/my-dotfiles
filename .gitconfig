@@ -1,0 +1,7 @@
+[user]
+	email = chukwurahb@gmail.com
+	name = Somtoo Chukwurah
+[credential]
+	helper = store
+[core]
+	editor = nvim
