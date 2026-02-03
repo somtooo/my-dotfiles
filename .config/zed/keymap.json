@@ -1,0 +1,97 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-1": "workspace::ToggleLeftDock",
+      "ctrl-2": "workspace::ToggleBottomDock",
+      "ctrl-3": "workspace::ToggleRightDock",
+      "ctrl-4": "agent::ToggleFocus",
+      "ctrl-5": "debug_panel::ToggleFocus",
+      "ctrl-7": "terminal_panel::ToggleFocus",
+      "ctrl-8": "git_panel::ToggleFocus"
+    }
+  },
+
+  {
+    "context": "Editor && vim_mode == insert && !menu",
+    "bindings": {
+      // "j k": "vim::SwitchToNormalMode"
+    }
+  },
+
+  {
+    "context": "Editor && !menu",
+    "bindings": {
+      "ctrl-c": "editor::Copy", // vim default: return to normal mode
+      "ctrl-x": "editor::Cut", // vim default: decrement
+      "ctrl-v": "editor::Paste", // vim default: visual block mode
+      "ctrl-y": "editor::Undo", // vim default: line up
+      "ctrl-f": "buffer_search::Deploy", // vim default: page down
+      "ctrl-o": "workspace::Open", // vim default: go back
+      "ctrl-s": "workspace::Save", // vim default: show signature
+      "ctrl-a": "editor::SelectAll" // vim default: increment
+    }
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      // Window Management
+      "space w v": "pane::SplitRight",
+      "space w s": "pane::SplitDown",
+      "space w d": ["pane::CloseAllItems", { "close_pinned": false }],
+
+      // Buffer (Tab) Management
+      "space b b": "file_finder::Toggle",
+      "space b d": ["pane::CloseActiveItem", { "close_pinned": false }],
+      "space b n": "pane::ActivateNextItem",
+      "space b p": "pane::ActivatePreviousItem",
+      "space b u": "pane::ReopenClosedItem",
+      "space b x": ["pane::CloseAllItems", { "close_pinned": false }],
+      "space b ctrl-d": ["pane::CloseInactiveItems", { "close_pinned": false }],
+
+      // Error Navigation
+      "space e l": "diagnostics::Deploy",
+      "space e n": "editor::GoToDiagnostic",
+      "space e p": "editor::GoToPreviousDiagnostic",
+      "space e x": "editor::Hover",
+
+      // File Operations
+      "space f /": "project_search::ToggleFocus",
+      "space f y y": "workspace::CopyPath",
+      "space f R": "editor::Rename",
+      "space f r": "tab_switcher::ToggleAll",
+      "space f s": "pane::RevealInProjectPanel",
+
+      // Git
+      "space g c": "git_panel::ToggleFocus",
+
+      // Leader
+      "space '": "terminal_panel::ToggleFocus",
+
+      // Debug
+      "space d B": "debug_panel::ToggleFocus",
+      "space d b": "editor::ToggleBreakpoint",
+      "space d c": "debugger::Continue",
+      "space d D": "debugger::Start",
+      "space d d": "debugger::Start",
+      "space d n": "debugger::StepOver",
+      "space d o": "debugger::StepOut",
+      "space d s": "debugger::StepInto",
+
+      // Run
+      "space r c": ["task::Spawn", { "task_name": "Run Class" }],
+
+      // Refactoring
+      "space R a": "editor::ToggleCodeActions",
+      "space R i": "editor::OrganizeImports",
+      "space R c": "editor::Format"
+    }
+  }
+]

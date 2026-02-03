@@ -1,0 +1,84 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "icon_theme": "Material Icon Theme",
+  "base_keymap": "JetBrains",
+  "terminal": {
+    "button": false,
+    "dock": "right"
+  },
+  "show_edit_predictions": false,
+  "project_panel": {
+    "button": false,
+    "hide_gitignore": false,
+    "dock": "right",
+    "sticky_scroll": false
+  },
+  "auto_update": true,
+  "agent": {
+    "always_allow_tool_actions": true,
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5-codex"
+    },
+    "default_profile": "write",
+    "model_parameters": []
+  },
+  "vim_mode": true,
+  "relative_line_numbers": "enabled",
+  "ui_font_size": 15,
+  "buffer_font_size": 13.5,
+  "ui_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Blacklight Blur"
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "git_panel": {
+    "button": false,
+    "dock": "right"
+  },
+  "autosave": "on_focus_change",
+  "tab_bar": {
+    "show": false
+  },
+  "title_bar": {
+    "show_sign_in": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "toolbar": {
+    "quick_actions": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "search": {
+    "button": false
+  },
+  "debugger": {
+    "button": false
+  },
+  "agent_servers": {
+    "OpenCode": {
+      "command": "opencode",
+      "args": ["acp"]
+    }
+  }
+}
